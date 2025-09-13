@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Laptop Request Catalog</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            color: #333;
+            text-align: center;
+        }
+
+        .catalog {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .laptop-card {
+            background-color: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        .laptop-card img {
+            width: 100%;
+            border-radius: 5px;
+        }
+
+        .laptop-card h2 {
+            font-size: 1.2em;
+            margin-top: 10px;
+        }
+
+        .laptop-card p {
+            color: #666;
+            font-size: 0.9em;
+        }
+
+        .request-button {
+            margin-top: 10px;
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px;
+            border: none;
+            width: 100%;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .request-button:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Laptop Request Catalog</h1>
+
+    <div class="catalog">
+        <div class="laptop-card">
+            <img src="https://via.placeholder.com/250x150?text=Laptop+1" alt="Laptop 1">
+            <h2>Dell Inspiron 15</h2>
+            <p>Intel i5, 8GB RAM, 512GB SSD</p>
+            <button class="request-button">Request Laptop</button>
+        </div>
+
+        <div class="laptop-card">
+            <img src="https://via.placeholder.com/250x150?text=Laptop+2" alt="Laptop 2">
+            <h2>HP Pavilion x360</h2>
+            <p>Intel i7, 16GB RAM, 1TB SSD</p>
+            <button class="request-button">Request Laptop</button>
+        </div>
+
+        <div class="laptop-card">
+            <img src="https://via.placeholder.com/250x150?text=Laptop+3" alt="Laptop 3">
+            <h2>Lenovo ThinkPad E14</h2>
+            <p>AMD Ryzen 5, 8GB RAM, 512GB SSD</p>
+            <button class="request-button">Request Laptop</button>
+        </div>
+    </div>
+
+</body>
+</html>
